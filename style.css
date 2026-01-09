@@ -1,0 +1,37 @@
+
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+#matrix {
+  display: grid;
+  grid-template-columns: repeat(4, 80px);
+  grid-gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
+.cell {
+  width: 80px;
+  height: 80px;
+  background-color: #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.cell.selected {
+  background-color: lightgreen;
+}
+.cell img {
+  display: none;
+  width: 40px;
+  height: 40px;
+}
+.cell.selected img {
+  display: block;
+}
+button {
+  margin: 10px;
+  padding: 10px 20px;
+}
